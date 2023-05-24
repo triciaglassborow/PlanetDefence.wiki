@@ -2,7 +2,7 @@
 
 ## Description
 A recreation of the classic arcade game "Space Invaders".
-Planet Defence is a game where you are the sole defender of Earth from an alien invasion. You must survive all 3 waves of the aliens attacks by shooting out all enemy ships before they reach Earth and dodging their returning fire.
+Planet Defence is a game where you are the sole defender of Earth from an alien invasion. You must survive all 3 waves of the aliens attacks by shooting out all enemy ships before they reach Earth.
 
 #### Objective = Survive all 3 waves
 
