@@ -19,7 +19,21 @@ Planet Defence is a game where you are the sole defender of Earth from an alien 
 1. Killing ships will increase points depending on the enemy ships health
 
 ## Case Diagram
-
-## Case Descriptions 
-
+![](https://github.com/triciaglassborow/PlanetDefence/blob/master/App05/App05/Screenshots/Case%20Diagram.png)
 ## Class Diagram
+![](https://github.com/triciaglassborow/PlanetDefence/blob/master/App05/App05/Screenshots/Screenshot%202023-05-25%20102044.png)
+
+## Testing
+### Start
+![](https://github.com/triciaglassborow/PlanetDefence/blob/master/App05/App05/Screenshots/Start.png)
+### Round 1
+![](https://github.com/triciaglassborow/PlanetDefence/blob/master/App05/App05/Screenshots/Round%201.png)
+### Round 2
+![](https://github.com/triciaglassborow/PlanetDefence/blob/master/App05/App05/Screenshots/Round%202.png)
+### Round 3
+![](https://github.com/triciaglassborow/PlanetDefence/blob/master/App05/App05/Screenshots/Round%203.png)
+### Lose
+![](https://github.com/triciaglassborow/PlanetDefence/blob/master/App05/App05/Screenshots/Lose.png)
+### Win
+![](https://github.com/triciaglassborow/PlanetDefence/blob/master/App05/App05/Screenshots/Win.png)
+
