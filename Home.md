@@ -41,16 +41,19 @@ Planet Defence is a game where you are the sole defender of Earth from an alien 
 | Test No | Test | Data Entered/ Condition | Expected Result | Actual Result | Comments |
 | ---- | ---- | ---- | ---- | ---- | ---- |
 1 | Start Game | Enter | Wave 1 starts | wave 1 starts | Correct
-2 | Shooting | Space | Projectile fires | Projectile fires | Correct
-3 | Enemy Gets Hit | Projectile Colliding | Projectile returns to player position | Projectile returns to player position | Correct
-4 | Enemy Loses life| Projectile Colliding | Lives + 1 | Lives + 1 | Correct
-5 | Blue Enemy Dies | Lives = 1 | Blue Enemy disappears | Blue Enemy disappears | Correct
-6 | Red Enemy Dies | Lives = 2 | Red Enemy disappears | Red Enemy disappears | Correct
-7 | Green Enemy Dies | Lives = 3 | Green Enemy disappears | Green Enemy disappears | Correct
+2 | Shooting | Space | Player bullet fires | Player bullet fires | Correct
+3 | Enemy Gets Hit | Player bullet Colliding | Player bullet returns to player position | Player bullet returns to player position | Correct
+4 | Enemy Loses life| Player bullet Colliding | Lives + 1 | Lives + 1 | Correct
+5 | Blue Enemy Dies | Lives = 1 | Blue Enemy disappears and Score + 1 | Blue Enemy disappears and Score + 1 | Correct
+6 | Red Enemy Dies | Lives = 2 | Red Enemy disappears and Score + 2| Red Enemy disappears and Score + 2 | Correct
+7 | Green Enemy Dies | Lives = 3 | Green Enemy disappears and Score + 3 | Green Enemy disappears and Score + 3 | Correct
 8 | Wave 2 | All wave 1 Enemies are dead | Wave 2 Enemies appear | Wave 2 Enemies appear | Correct
 9 | Wave 3 | All wave 2 Enemies are dead | Wave 3 Enemies appear | Wave 3 Enemies appear | Correct
 10| Player Dies | Enemy collides with Player | Game Over Screen | Game Over Screen | Correct
 11 | Enemies Win | Enemy Reaches the Bottom of the Screen | Game Over | Nothing | Incorrect
 
 ## Evaluation
-* 
+* Add a Bottom wall sprite and if an enemy collides with it trigger game over
+* If you leave the game on the game over screen, the game is still running underneath. So if you leave it long enough the enemies eventually collied with the player bullet. This is because the player bullet is under the player character, and there is nothing to check to see if the Player bullet is visible before the enemy ship loses a life.
+* Player Character and Player bullet sprites coordinates are set from their top left hand point, but they are drawn from the centre point (using GetCentrePoint()). This means when the enemy ships collied with the bullet or the player, they are colliding with the sprite not the drawing which are not at the same point. Every collision actually happens a little to the right of what the user is seeing.
+* The game is functional, the player can start it, there is a win and lose screen and the score goes up depending on what ship dies and that score is displayed in the top right hand corner. a way to make the scoring clearer would be to have when the ship dies a little +(ships score value) is briefly displayed where the ship dies. 
