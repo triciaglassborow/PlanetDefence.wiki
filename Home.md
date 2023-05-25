@@ -26,11 +26,11 @@ Planet Defence is a game where you are the sole defender of Earth from an alien 
 ## Testing
 ### Start
 ![](https://github.com/triciaglassborow/PlanetDefence/blob/master/App05/App05/Screenshots/Start.png)
-### Round 1
+### Wave 1
 ![](https://github.com/triciaglassborow/PlanetDefence/blob/master/App05/App05/Screenshots/Round%201.png)
-### Round 2
+### Wave 2
 ![](https://github.com/triciaglassborow/PlanetDefence/blob/master/App05/App05/Screenshots/Round%202.png)
-### Round 3
+### Wave 3
 ![](https://github.com/triciaglassborow/PlanetDefence/blob/master/App05/App05/Screenshots/Round%203.png)
 ### Lose
 ![](https://github.com/triciaglassborow/PlanetDefence/blob/master/App05/App05/Screenshots/Lose.png)
@@ -38,3 +38,16 @@ Planet Defence is a game where you are the sole defender of Earth from an alien 
 ![](https://github.com/triciaglassborow/PlanetDefence/blob/master/App05/App05/Screenshots/Win.png)
 
 ### Black Box Testing
+| Test No | Test | Data Entered/ Condition | Expected Result | Actual Result | Comments |
+| ---- | ---- | ---- | ---- | ---- | ---- |
+1 | Start Game | Enter | Wave 1 starts | wave 1 starts | Correct
+2 | Shooting | Space | Projectile fires | Projectile fires | Correct
+3 | Enemy Gets Hit | Projectile Colliding | Projectile returns to player position | Projectile returns to player position | Correct
+4 | Enemy Loses life| Projectile Colliding | Lives + 1 | Lives + 1 | Correct
+5 | Blue Enemy Dies | Lives = 1 | Blue Enemy disappears | Blue Enemy disappears | Correct
+6 | Red Enemy Dies | Lives = 2 | Red Enemy disappears | Red Enemy disappears | Correct
+7 | Green Enemy Dies | Lives = 3 | Green Enemy disappears | Green Enemy disappears | Correct
+8 | Wave 2 | All wave 1 Enemies are dead | Wave 2 Enemies appear | Wave 2 Enemies appear | Correct
+9 | Wave 3 | All wave 2 Enemies are dead | Wave 3 Enemies appear | Wave 3 Enemies appear | Correct
+10| Player Dies | Enemy collides with Player | Game Over Screen | Game Over Screen | Correct
+11 | Enemies Win | Enemy Reaches the Bottom of the Screen | Game Over | Nothing | Incorrect
