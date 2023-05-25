@@ -51,3 +51,6 @@ Planet Defence is a game where you are the sole defender of Earth from an alien 
 9 | Wave 3 | All wave 2 Enemies are dead | Wave 3 Enemies appear | Wave 3 Enemies appear | Correct
 10| Player Dies | Enemy collides with Player | Game Over Screen | Game Over Screen | Correct
 11 | Enemies Win | Enemy Reaches the Bottom of the Screen | Game Over | Nothing | Incorrect
+
+## Evaluation
+* 
