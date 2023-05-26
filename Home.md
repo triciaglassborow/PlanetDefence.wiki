@@ -52,6 +52,8 @@ Planet Defence is a game where you are the sole defender of Earth from an alien 
 10| Player Dies | Enemy collides with Player | Game Over Screen | Game Over Screen | Correct
 11 | Enemies Win | Enemy Reaches the Bottom of the Screen | Game Over | Nothing | Incorrect
 
+## Presentation
+[https://youtu.be/yUMT87aAubQ ](https://youtu.be/yUMT87aAubQ )
 ## Evaluation
 * Add a Bottom wall sprite and if an enemy collides with it trigger game over
 * If you leave the game on the game over screen, the game is still running underneath. So if you leave it long enough the enemies eventually collied with the player bullet. This is because the player bullet is under the player character, and there is nothing to check to see if the Player bullet is visible before the enemy ship loses a life.
